@@ -13,25 +13,26 @@
 
 ### About Me
 
-I'm an Information Technology student at **Zagazig University** with **2 years of hands-on focus** in **Cybersecurity**, **Web Application Penetration Testing**, and **Bug Bounty Hunting**.
+I'm a **Computer Science** student at **Zagazig University (FCI)** with **2 years of hands-on focus** in **Cybersecurity**, **Web Application Penetration Testing**, and **Bug Bounty Hunting**.
 
-- 🔍 **Focus Areas:** OWASP Top 10 (`IDOR`, `XSS`, `SSRF`, Broken Access Control, Business Logic flaws)
-- 🛰️ **Recon & Enumeration:** Attack surface mapping, subdomain/endpoint discovery, static JS inspection
-- 🌐 **Network & Systems:** TCP/IP, HTTP/traffic analysis, Linux administration, security automation in **Python**
-- 🧪 **Labs & Practice:** Hack The Box, TryHackMe, VulnHub
+- 🔍 **Focus Areas:** OWASP Top 10 (`SQLi`, `XSS`, `IDOR`, `SSRF`, `CSRF`, `XXE`, `NoSQLi`, Auth/2FA Bypass & Business Logic flaws)
+- 🛰️ **Recon & Enumeration:** Attack surface mapping, subdomain/directory fuzzing, and manual Burp Suite testing
+- 🧪 **Labs & Practice:** PortSwigger Web Security Academy, TryHackMe, Hack The Box, VulnHub & CTFs
+- 🎓 **Training & Certifications:** Red Teaming & Ethical Hacking Diploma (Red Nexus) · MaharaTech - ITI (Red Hat Linux I, Networking & Cloud) · eJPTv2 & Bug Bounty curricula
 - 🎯 **Open To:** Junior Penetration Tester, Application Security, Security Analyst, and Internship roles
 
 ---
 
 ### Technical Toolkit
 
-**Security & Recon:** `Burp Suite` · `Nmap` · `Wireshark` · `Metasploit` · `sqlmap` · `httpx` · `Subfinder`  
-**Development & Scripting:** `Python` · `Bash` · `Linux` · `HTML/JS` · `SQL` · `FastAPI` · `Git`
+**Web & Recon:** `Burp Suite` · `sqlmap` · `ffuf` · `Gobuster` · `Dirsearch` · `WPScan` · `Subfinder` · `httpx`  
+**Network & Exploitation:** `Nmap` · `Masscan` · `Wireshark` · `Metasploit` · `Netcat` · `Hashcat`  
+**Systems & Code:** `Kali Linux` · `Red Hat Linux` · `Ubuntu` · `Python` · `PHP` · `C++` · `MySQL` · `MongoDB` · `Git`
 
 ---
 
 ### What I'm Building Here
 
-I use this GitHub to share defensive & offensive security tooling, recon/auditing CLIs, lab write-ups, and practical research workflows.
+I use this GitHub to share security write-ups, recon/auditing scripts, and practical lab notes.
 
 > 📫 **Reach out:** [LinkedIn](https://www.linkedin.com/in/mohamed-hawary-065760320/) · `20912023100364@fci.zu.edu.eg`
